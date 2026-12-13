@@ -1,0 +1,294 @@
+body {
+    background-color: #f5f1eb;
+    font-family: Arial;
+    margin: 0;
+    color: #292929;
+}
+header {
+    background-color: white;
+    height: 100px;
+    padding: 10px 50px;
+}
+.logo {
+    float: left;
+}
+.logo h1 {
+    font-size: 30px; 
+}
+.logo p {
+    font-size: 12px;
+    text-align: center;
+}
+.nav {
+    float: right;
+    margin-top: 40px;
+}
+.nav a {
+    text-decoration: none;
+    color: #292929;
+    margin-left: 30px;
+    font-size: 16px;
+}
+.nav a:hover {
+    color: #a58b6b;
+}
+.naslovna {
+    background-color: #b9a58e;
+    height: 350px;
+    text-align: center;
+    padding: 100px 30px 0 30px;
+    color: white;
+}
+.naslovna h2 {
+    font-size: 38px;
+}
+.naslovna p {
+    font-size: 18px;
+}
+.naslovna a {
+    background-color: white;
+    color: #292929;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+.naslovna a:hover {
+    background-color: #292929;
+    color: white;
+}
+.onama {
+    background-color: white;
+    padding: 60px 150px;
+    text-align: center;
+}
+.onama h2 {
+    font-size: 30px;
+}
+.onama p {
+    font-size: 17px;
+    margin: 20px;
+}
+.zasto {
+    padding: 60px;
+    text-align: center;
+}
+.kartice {
+    display: flex;
+    justify-content: center;
+}
+.kartica {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+.kartica h3 {
+    font-size: 20px;
+}
+.kartica p {
+    font-size: 15px;
+}
+footer {
+    background-color: hsl(0, 1%, 19%);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.naslovna p {
+    animation: animacija 2s;
+}
+@keyframes animacija {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+.kartica:hover {
+    background-color: #a49889;
+    transition: 0.5s;
+}
+.naslovna a {
+    transition: 0.5s;
+}
+.naslov-usluge {
+    background-color: rgb(185, 165, 142);
+    height: 250px;
+    text-align: center;
+    padding-top: 80px;
+    color: white;
+}
+.naslov-usluge h1 {
+    font-size: 38px;
+}
+.naslov-usluge p {
+    font-size: 18px;
+}
+.usluge {
+    background-color: rgb(245, 241, 235);
+    padding: 60px;
+    text-align: center;
+}
+.usluge h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.kartice-usluge {
+    display: flex;
+    justify-content: center;
+}
+.usluga {
+    background-color: white;
+    width: 240px;
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: 0.5s;
+}
+.usluga img {
+    width: 100%;
+    height: 180px;
+    border-radius: 5px;
+}
+.usluga h3 {
+    font-size: 19px;
+    margin: 15px 0;
+}
+.usluga p {
+    font-size: 15px;
+    
+}
+.usluga:hover {
+    background-color: rgb(227, 208, 184);
+}
+
+.galerija {
+    background-color: rgb(215, 200, 180);
+    padding: 40px;
+    text-align: center;
+}
+
+.galerija h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.galerija p {
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.slike {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.red-slike img {
+    width: 250px;
+    height: 200px;
+    margin-left: 200px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: 1s;
+}
+.red-slike img:hover {
+    transform: scale(1.08);
+    border-radius: 15px;
+}
+.kontakt-naslov {
+   background-color: rgb(185, 165, 142);
+    height: 250px;
+    text-align: center;
+    padding-top: 80px;
+    color: white;
+}
+.kontakt-naslov h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.kontakt-naslov p {
+    font-size: 18px;
+}
+.kontakt-sadrzaj {
+    display: flex;
+    padding: 60px 5%;
+}
+.kontakt-info {
+    width: 40%;
+    padding: 30px;
+    background-color: #f6efe7;
+}
+.kontakt-info h2 {
+    margin-bottom: 25px;
+}
+.kontakt-info h3 {
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+.kontakt-info p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+.kontakt-forma {
+    width: 60%;
+}
+.kontakt-forma h2 {
+    margin-bottom: 25px;
+}
+.kontakt-forma form {
+    display: flex;
+    flex-direction: column;
+}
+.kontakt-forma label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+.kontakt-forma input,
+.kontakt-forma textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    resize: none;
+}
+.kontakt-forma button {
+    padding: 14px;
+    background-color: #333;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+.kontakt-forma button:hover {
+    background-color: #777;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul li {
+        margin: 10px;
+    }
+    .kontakt-sadrzaj {
+        flex-direction: column;
+        padding: 30px 5%;
+    }
+    .kontakt-info {
+        width: 100%;
+    }
+    .kontakt-forma {
+        width: 100%;
+    }
+    .red-slike img {
+        width: 90%;
+        height: auto;
+    }
+}
