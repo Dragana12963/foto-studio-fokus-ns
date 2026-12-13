@@ -260,7 +260,7 @@ footer {
 .kontakt-forma button:hover {
     background-color: #777;
 }
-@media screen (max-width: 768px) {
+@media (max-width: 768px) {
     header {
         flex-direction: column;
     }
