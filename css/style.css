@@ -159,34 +159,28 @@ footer {
 }
 .usluga p {
     font-size: 15px;
-    
 }
 .usluga:hover {
     background-color: rgb(227, 208, 184);
 }
-
 .galerija {
     background-color: rgb(215, 200, 180);
     padding: 40px;
     text-align: center;
 }
-
 .galerija h2 {
     font-size: 30px;
     margin-bottom: 15px;
 }
-
 .galerija p {
     font-size: 16px;
     margin-bottom: 35px;
 }
-
 .slike {
     width: 100%;
     display: flex;
     justify-content: center;
 }
-
 .red-slike img {
     width: 250px;
     height: 200px;
@@ -266,7 +260,7 @@ footer {
 .kontakt-forma button:hover {
     background-color: #777;
 }
-@media (max-width: 768px) {
+@media screen (max-width: 768px) {
     header {
         flex-direction: column;
     }
